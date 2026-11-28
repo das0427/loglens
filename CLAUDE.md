@@ -5,8 +5,9 @@
 ## 現在の状態（2026-11-28）
 
 - 要件定義と DESIGN.md が完成。コードはまだない（`scripts/` の検証スクリプトだけ）
-- git は `main` で初期化済み。GitHub の `das0427/loglens`（公開、MIT）はまだ作っていない。作成と push はユーザーの承認を得てから行う
-- git の `user.name` / `user.email` は未設定。コミットするときは、このリポジトリだけに GitHub の noreply アドレス（`<id>+das0427@users.noreply.github.com`、id は `gh api user --jq .id` で取得する）を設定する。ユーザーの実際のメールアドレスは使わない
+- GitHub の公開リポジトリ https://github.com/das0427/loglens （MIT）に、初回コミットを `main` で push 済み
+- git の `user.name` / `user.email` は、このリポジトリだけに GitHub の noreply アドレスで設定済み。ユーザーの実際のメールアドレスは使わない
+- M0 以降の作業はブランチを切って進め、PR を出す。`main` に直接 push しない。push と PR の作成はユーザーの承認を得てから行う
 - 次の作業: REQUIREMENTS.md「8. 実装の順序」の **M0 技術検証**（単一 HTML を `file://` で開き、Blob URL の Worker、File System Access API、DecompressionStream、ハッシュ方式の CSP が動くことを確かめる。あわせて、Worker の中から外部ホストへの `fetch()` が CSP で止まることを、`file://` と `hosted` ビルドの両方で確かめる）
 
 ## 作業の進め方
